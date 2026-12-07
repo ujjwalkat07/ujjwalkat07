@@ -17,8 +17,8 @@ Currently working in **AI agents, LLM observability, distributed systems, and ba
 ## Current Projects
 
 - **Zero-Context** — An open-source memory layer for AI agents, with a Python SDK to add, search, update, and delete scoped memories. Built with FastAPI, Google Gemini embeddings, and PostgreSQL pgvector. [Live Demo](https://0context.vercel.app/) · [GitHub Repo](https://github.com/ujjwalkat07/Zero-Context) · [Blog](https://ujjwalkatiyar.in/blog/the-engineering-behind-zero-context)
-- **ASI-Telemetry** — AI agent observability platform with execution tracing, logs, metrics, workflow visualization, and agent health monitoring. [Live Demo](ADD_ASI_TELEMETRY_LINK)
-- **Exchange-X** — A cryptocurrency exchange with a price-priority order matching engine, real-time market data, and wallet updates. Built with Kafka, Redis, WebSockets, and MongoDB. [Live Demo](ADD_EXCHANGE_X_LINK)
+- **ASI-Telemetry** — AI agent observability platform with execution tracing, logs, metrics, workflow visualization, and agent health monitoring. [Live Demo](https://asi-telemetry.vercel.app)
+- **Exchange-X** — A cryptocurrency exchange with a price-priority order matching engine, real-time market data, and wallet updates. Built with Kafka, Redis, WebSockets, and MongoDB. [Live Demo](https://web-exchange-x.onrender.com)
 - **CRM-X** — An AI-powered CRM that helps businesses manage leads and generate personalized client emails. [Live Demo](https://crm-x-crm-client.vercel.app/)
 - **GitHub Mobile Widgets** — A compact, mobile-first Expo + React Native project with lightweight GitHub widgets and reusable UI components for iOS and Android. [GitHub Repo](ADD_WIDGETS_REPO_LINK)
 - **AquaHome** — A water delivery management system with QR-based doorstep billing. [Live Demo](https://aquahome-one.vercel.app/)
